@@ -1,0 +1,55 @@
+{
+  "schema_version": "1.0",
+  "name": "retry-backoff-policy",
+  "title": "Retry Backoff Policy",
+  "summary": "Calculate capped exponential retry delays with deterministic jitter and optional Retry-After guidance.",
+  "collection": "UnlimitedBD Labs",
+  "attribution": "Created and owned by Shoukhin.",
+  "license": "MIT",
+  "language": "Python",
+  "runtime": "Python 3.10+",
+  "dependencies": "Python standard library",
+  "interface": {
+    "kind": "cli",
+    "example": "python tool.py 3 --base 1 --cap 60 --mode equal --fraction 0.5",
+    "inputs": "Retry attempt, base, cap, jitter mode, fraction and optional Retry-After",
+    "outputs": "Calculated delay",
+    "documentation": "README.md",
+    "limitations": "Calculates delays only; does not retry operations or execute commands."
+  },
+  "source_files": [
+    "tool.py"
+  ],
+  "test_files": [
+    "test_tool.py"
+  ],
+  "test_command": "python -m unittest -v",
+  "topics": [
+    "backoff",
+    "fault-tolerance",
+    "python",
+    "resilience",
+    "retry",
+    "unlimitedbd-labs",
+    "open-source",
+    "automation",
+    "offline-tools"
+  ],
+  "hashtags": [
+    "#Backoff",
+    "#FaultTolerance",
+    "#Python",
+    "#Resilience",
+    "#Retry",
+    "#UnlimitedbdLabs",
+    "#OpenSource",
+    "#Automation",
+    "#OfflineTools"
+  ],
+  "discovery_text": "Calculate capped exponential retry delays with deterministic jitter and optional Retry-After guidance. Inputs: Retry attempt, base, cap, jitter mode, fraction and optional Retry-After. Outputs: Calculated delay. Limits: Calculates delays only; does not retry operations or execute commands.",
+  "docs": {
+    "readme": "README.md",
+    "llms": "llms.txt"
+  },
+  "metadata_format": "UnlimitedBD Labs custom discovery metadata; not an execution authorization or a standardized tool schema"
+}
